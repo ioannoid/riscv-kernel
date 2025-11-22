@@ -1,0 +1,178 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/kernel/kmain.o",
+      "kernel/kmain.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/kernel/kmain.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/kernel/kmain.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/kernel/memory.o",
+      "kernel/memory.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/kernel/memory.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/kernel/memory.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/kernel/spinlock.o",
+      "kernel/spinlock.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/kernel/spinlock.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/kernel/spinlock.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/arch/riscv/info.o",
+      "arch/riscv/info.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/arch/riscv/info.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/arch/riscv/info.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/arch/riscv/init.o",
+      "arch/riscv/init.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/arch/riscv/init.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/arch/riscv/init.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/arch/riscv/io.o",
+      "arch/riscv/io.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/arch/riscv/io.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/arch/riscv/io.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/arch/riscv/pci.o",
+      "arch/riscv/pci.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/arch/riscv/pci.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/arch/riscv/pci.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/riscv64-elf-gcc",
+      "-Wall",
+      "-Wextra",
+      "-march=rv64gc",
+      "-mcmodel=medany",
+      "-ffreestanding",
+      "-mno-relax",
+      "-O1",
+      "-fpie",
+      "-Iinclude",
+      "-Iarch/riscv/include",
+      "-c",
+      "-o",
+      "objects/arch/riscv/trap.o",
+      "arch/riscv/trap.c"
+    ],
+    "directory": "/home/ioannis/Coding/C/riscv_kernel",
+    "file": "/home/ioannis/Coding/C/riscv_kernel/arch/riscv/trap.c",
+    "output": "/home/ioannis/Coding/C/riscv_kernel/objects/arch/riscv/trap.o"
+  }
+]
